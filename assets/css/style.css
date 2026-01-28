@@ -1,0 +1,100 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+/* BACKGROUND */
+body {
+    background: #ebf9fb;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CONTAINER */
+.container {
+    width: 100%;
+}
+
+/* FORM BOX */
+form {
+    width: 400px;
+    background: white;
+    margin: auto;
+    padding: 30px 20px;
+    box-shadow: 0px 0px 100px 4px #d6d6d6;
+    border-radius: 10px;
+}
+
+/* JUDUL */
+form h2 {
+    text-align: center;
+    font-weight: 300;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+/* LABEL */
+label {
+    font-size: 11pt;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* INPUT & SELECT */
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    font-size: 11pt;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    background: #2aa7e2;
+    color: white;
+    font-size: 11pt;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e90c7;
+}
+
+/* LINK TEXT */
+p {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 12pt;
+}
+
+p a {
+    color: #0b00d7;
+    text-decoration: none;
+}
+
+p a:hover {
+    color: #8001da;
+    text-decoration: underline;
+}
+
+/* ALERT (KALAU DIPAKAI NANTI) */
+.alert {
+    background: #e44e4e;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #b32929;
+    margin-bottom: 15px;
+}
